@@ -33,11 +33,15 @@ How To Run
  python3 password_checker.py
  
 4.Example Output
+
  Please enter the password: MyPass!23
+ 
 Password is strong
+
 Score: 5/5
 
 Limitation & Future Improvements 
+
 Detect common words embedded inside longer passwords (e.g., my_password_2026).
 
 Handle leetspeak substitutions (e.g., @ for a, 0 for o).
