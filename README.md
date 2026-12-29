@@ -14,17 +14,17 @@ A Python CLI tool evaluate password strength by checking against a local common-
 -use Entropy to caliculate password sterength E = L * log2(N) and Assign password strength based on below table
 
 
-entropy        strength
+entropy                       strength
 
-< 28 bits       Very Weak
+< 28 bits                     Very Weak
 
-28 - 35         Weak
+28 - 35                       Weak
 
-36 - 59         Medium
+36 - 59                       Medium
 
-60 - 127        Strong
+60 - 127                      Strong
 
->= 128          Very Strong
+> = 128                       Very Strong
 
 
 ## Project Structure
