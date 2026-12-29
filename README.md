@@ -5,26 +5,23 @@ A Python CLI tool evaluate password strength by checking against a local common-
 
 ## Features
 
--Checks input by reading file `common_passwords.txt` using case-insensitive `set` lookups for maching enterd password
+- Checks input by reading file `common_passwords.txt` using case-insensitive `set` lookups for maching enterd password
 
--Evaluates length (8+ characters),uppercase,lowercase,digits,and symbols.
+- Evaluates length (8+ characters),uppercase,lowercase,digits,and symbols.
 
--Assign a score out of 5(like 3/5)
+- Assign a score out of 5(like 3/5)
 
--use Entropy to caliculate password sterength E = L * log2(N) and Assign password strength based on below table
+- use Entropy to caliculate password sterength E = L * log2(N) and Assign password strength based on below table
 
 
-entropy                       strength
+| Entropy (bits) | Strength |
+| :--- | :--- |
+| < 28 bits | Very Weak |
+| 28 - 35 bits | Weak |
+| 36 - 59 bits | Medium |
+| 60 - 127 bits | Strong |
+| >= 128 bits | Very Strong |
 
-< 28 bits                     Very Weak
-
-28 - 35                       Weak
-
-36 - 59                       Medium
-
-60 - 127                      Strong
-
-> = 128                       Very Strong
 
 
 ## Project Structure
@@ -51,9 +48,9 @@ How To Run
 
 please Enter the password: Ab!
 
--password must have at least 8 characters
+- password must have at least 8 characters
 
--password must have at least one digit
+- password must have at least one digit
 
 Password strength: Very Weak
 
