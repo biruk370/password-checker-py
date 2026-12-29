@@ -75,5 +75,5 @@ Limitation & Future Improvements
 
 - Add automated tests and refactor checks into reusable functions.
 
-- Naive entropy estimation:** The entropy formula (`L × log2(R)`) assumes characters are chosen uniformly at random. It does not penalize predictable patterns such as repeated characters (e.g., `AAAAaaaa1111!!!!`), sequential characters (`123456`), or keyboard walks (`Qwerty!123`), so those passwords can receive an inflated bit score.
+- Naive entropy estimation: The entropy formula (`L × log2(R)`) assumes characters are chosen uniformly at random. It does not penalize predictable patterns such as repeated characters (e.g., `AAAAaaaa1111!!!!`), sequential characters (`123456`), or keyboard walks (`Qwerty!123`), so those passwords can receive an inflated bit score.
 
